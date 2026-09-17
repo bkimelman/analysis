@@ -221,7 +221,7 @@ void draw_iteration_graph(std::vector<TGraph*> graphs, std::vector<std::string> 
 }
 
 void plot_unfold(const char* unfoldfile = "run28_output_files/output_unfolded_data_pu_correct_calib_dijet_run28_iter_3_1000toys.root") {
-    gROOT->LoadMacro("/sphenix/u/egm2153/spring_2023/sPhenixStyle.C");
+    gROOT->LoadMacro("/sphenix/u/bkimelman/analysis/UE_in_pp/final_plotting/sPhenixStyle.C");
     gROOT->ProcessLine("SetsPhenixStyle()");
 
     std::vector<std::string> leg_tags = { "Unfold, iter 1", "Unfold, iter 2", "Unfold, iter 3", "Unfold, iter 4", "Unfold, iter 5", "Unfold, iter 6", 

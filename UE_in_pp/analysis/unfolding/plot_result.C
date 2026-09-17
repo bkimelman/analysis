@@ -387,7 +387,7 @@ void draw_result_with_syst(std::vector<TH1D*> truth, std::vector<TH1D*> unfold, 
 }
 
 void plot_result(int dijet = 1) {
-    gROOT->LoadMacro("/sphenix/u/egm2153/spring_2023/sPhenixStyle.C");
+    gROOT->LoadMacro("/sphenix/u/bkimelman/analysis/UE_in_pp/final_plotting/sPhenixStyle.C");
     gROOT->ProcessLine("SetsPhenixStyle()");
 
     std::vector<std::string> syst = {

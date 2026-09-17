@@ -23,7 +23,7 @@ std::vector<int> run_numbers;
 std::vector<double> collision_rates;
 std::vector<double> pileup_rates;
 std::vector<double> pileup_bins = {0.0,0.02,0.03,0.04,0.05,0.06,0.07,0.08,0.09,0.1,0.2};
-std::vector<double> pileup_correction = {0.0091, 0.0091, 0.0093}; // updated correction with EMCal calib + -1.0 GeV cutoff old correction with MBD cut: {0.02,0.018,0.021}, correction determined from both, dijet and efrac cuts 
+std::vector<double> pileup_correction = {0.01565, 0.01540, 0.01702}; // updated correction with EMCal calib + -1.0 GeV cutoff old correction with MBD cut: {0.02,0.018,0.021}, correction determined from both, dijet and efrac cuts 
 
 // get pile up rates for correction
 void get_pileup_rates(const char* infilename) {
@@ -87,7 +87,7 @@ void analysis_data(int runnumber = 51274, std::string bkg_cut = "dijet", bool cl
   TFile *f_out = new TFile(outfilename.c_str(), "RECREATE");
 
   /////////////// Read Files ///////////////
-  get_pileup_rates("/sphenix/user/egm2153/calib_study/analysis/UE_in_pp/macro/mbdliverate_grl100625.txt");
+  get_pileup_rates("/sphenix/u/bkimelman/analysis/UE_in_pp/macro/mbdliverate_grl100625.txt");
   //get_pileup_rates("/sphenix/user/egm2153/calib_study/analysis/UE_in_pp/analysis/pileup/0mrad_collision_rates.txt");
   //get_pileup_rates("/sphenix/user/egm2153/calib_study/analysis/UE_in_pp/analysis/pileup/updated_1.5mrad_collision_rates.txt");
   const char* baseDirJet = "/sphenix/tg/tg01/jets/egm2153/UEinppOutput";

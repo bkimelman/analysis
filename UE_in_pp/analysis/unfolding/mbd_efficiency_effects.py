@@ -5,7 +5,7 @@ import sys
 import os
 from array import array
 
-ROOT.gROOT.LoadMacro("/sphenix/u/egm2153/spring_2023/sPhenixStyle.C");
+ROOT.gROOT.LoadMacro("/sphenix/u/bkimelman/analysis/UE_in_pp/final_plotting/sPhenixStyle.C");
 ROOT.gROOT.ProcessLine("SetsPhenixStyle()")
 
 ROOT.gROOT.SetBatch(True)

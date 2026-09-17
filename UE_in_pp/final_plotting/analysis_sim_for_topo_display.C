@@ -866,7 +866,7 @@ void analysis_sim(std::string runtype = "mb", int start_seg = 0, int end_seg = 2
         float truth_et_transverse = 0;
         for (int i = 0; i < truthpar_n; i++) {
             if (fabs(truthpar_eta[i]) > 1.1) { continue; }
-            if (truthpar_e[i] / cosh(truthpar_eta[i]) < 0.5) { continue; } // edited back to 0.2 for sPHENIX primary particle list
+            if (truthpar_e[i] / cosh(truthpar_eta[i]) < 0.5) { continue; } // edited to E_T < 0.5 for all particles
             float dphi = get_dphi(truthlead.Phi(),truthpar_phi[i]);
             if (fabs(dphi) > M_PI/3.0 && fabs(dphi) < (2.0*M_PI)/3.0) { 
                 truth_et_transverse += truthpar_e[i]/cosh(truthpar_eta[i]); 

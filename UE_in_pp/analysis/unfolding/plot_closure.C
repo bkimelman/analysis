@@ -312,7 +312,7 @@ void draw_unfolded_spectra(TH1D* truth, TH1D* measure, std::vector<TH1D*> unfold
 }
 
 void plot_closure(const char* closurefile = "output_closure_sim_run28_iter_2_1000toys.root") {
-    gROOT->LoadMacro("/sphenix/u/egm2153/spring_2023/sPhenixStyle.C");
+    gROOT->LoadMacro("/sphenix/u/bkimelman/analysis/UE_in_pp/final_plotting/sPhenixStyle.C");
     gROOT->ProcessLine("SetsPhenixStyle()");
 
     std::vector<std::string> full_leg_tags = { "Unfold, iter 1"};

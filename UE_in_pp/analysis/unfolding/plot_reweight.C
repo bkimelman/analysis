@@ -135,7 +135,7 @@ void draw_reweighted_spectra(TH1D* truth, TH1D* reweight, bool jet, std::pair<do
 }
 
 void plot_reweight(bool dijet = 1) {
-    gROOT->LoadMacro("/sphenix/u/egm2153/spring_2023/sPhenixStyle.C");
+    gROOT->LoadMacro("/sphenix/u/bkimelman/analysis/UE_in_pp/final_plotting/sPhenixStyle.C");
     gROOT->ProcessLine("SetsPhenixStyle()");
 
     std::vector<std::string> syst = {"calib_dijet"}; //,"calib_dijet_jesdown","calib_dijet_jesup","calib_dijet_jerdown","calib_dijet_jerup"};
